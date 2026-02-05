@@ -1,0 +1,8 @@
+{
+  "name": "OMT Cam Pro",
+  "description": "A professional high-performance camera transport application using Open Media Transport (OMT) for high-quality video streaming.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
